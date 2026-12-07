@@ -6,8 +6,8 @@ from fastapi.templating import Jinja2Templates
 BASE_DIR = pathlib.Path(__file__).parent
 print((BASE_DIR / "templates").exists())
 app = FastAPI()
-templates = Jinja2Templates(directory=str(BASE_DIR / "templates")) 
- 
+templates = Jinja2Templates(directory=str(BASE_DIR / "templates"))
+
 @app.get("/", response_class=HTMLResponse) # http GET
 def home_view(request: Request):
     print(request)
