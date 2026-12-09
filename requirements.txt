@@ -7,3 +7,6 @@ requests
 httpx2 # told to install by pytest
 pre-commit
 python-dotenv
+aiofiles
+python-multipart
+pillow
